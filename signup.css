@@ -1,0 +1,62 @@
+  body{
+            font-family:cursive,fantasy ;
+            background-color: rgb(189, 251, 227);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding:0;
+            margin:0;
+        }
+         div{
+            background-color: #4e8669;
+            border-radius: 8px;
+            width: 400px;
+            padding: 5px;
+            animation: shadeShift 6s infinite alternate ease-in-out;
+            }
+             @keyframes shadeShift {
+    0%   { background-color: #4e8669; }  /* normal green */
+    50%  { background-color: #5ca97e; }  /* slightly lighter */
+    100%  { background-color: #74c095; }  /* lightest shade */
+    
+  }
+
+ h1{  display: flex;
+            justify-content: center;
+            color: brown;
+             
+            margin-bottom: 10px;
+        }
+        form{
+            display: flex;
+            flex-direction:column;
+            
+            }
+            .name{
+                display: flex;
+                flex-direction: row;
+                gap:4px; 
+                box-sizing:border-box;
+                justify-content: center;    
+            }
+        input{
+            padding: 7px;
+            display: flex;
+            margin-bottom: 9px;
+            border-radius: 5px;
+            border: none;
+            background-color: bisque;
+        }
+        button{
+            display: flex;
+            color: black;
+            background-color: rgb(202, 90, 120);
+            border-radius: 6px;
+            padding: 7px;
+            justify-content: center;
+            size: 10px;
+        }
+        button:hover{
+            background-color: rgb(141, 19, 98);
+                    }
